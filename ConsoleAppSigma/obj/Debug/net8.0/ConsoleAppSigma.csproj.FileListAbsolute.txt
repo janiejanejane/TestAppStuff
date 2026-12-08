@@ -1,0 +1,14 @@
+/home/rene/Desktop/Folders/CodingProjects/TestAppStuff/ConsoleAppSigma/bin/Debug/net8.0/ConsoleAppSigma
+/home/rene/Desktop/Folders/CodingProjects/TestAppStuff/ConsoleAppSigma/bin/Debug/net8.0/ConsoleAppSigma.deps.json
+/home/rene/Desktop/Folders/CodingProjects/TestAppStuff/ConsoleAppSigma/bin/Debug/net8.0/ConsoleAppSigma.runtimeconfig.json
+/home/rene/Desktop/Folders/CodingProjects/TestAppStuff/ConsoleAppSigma/bin/Debug/net8.0/ConsoleAppSigma.dll
+/home/rene/Desktop/Folders/CodingProjects/TestAppStuff/ConsoleAppSigma/bin/Debug/net8.0/ConsoleAppSigma.pdb
+/home/rene/Desktop/Folders/CodingProjects/TestAppStuff/ConsoleAppSigma/obj/Debug/net8.0/ConsoleAppSigma.GeneratedMSBuildEditorConfig.editorconfig
+/home/rene/Desktop/Folders/CodingProjects/TestAppStuff/ConsoleAppSigma/obj/Debug/net8.0/ConsoleAppSigma.AssemblyInfoInputs.cache
+/home/rene/Desktop/Folders/CodingProjects/TestAppStuff/ConsoleAppSigma/obj/Debug/net8.0/ConsoleAppSigma.AssemblyInfo.cs
+/home/rene/Desktop/Folders/CodingProjects/TestAppStuff/ConsoleAppSigma/obj/Debug/net8.0/ConsoleAppSigma.csproj.CoreCompileInputs.cache
+/home/rene/Desktop/Folders/CodingProjects/TestAppStuff/ConsoleAppSigma/obj/Debug/net8.0/ConsoleAppSigma.dll
+/home/rene/Desktop/Folders/CodingProjects/TestAppStuff/ConsoleAppSigma/obj/Debug/net8.0/refint/ConsoleAppSigma.dll
+/home/rene/Desktop/Folders/CodingProjects/TestAppStuff/ConsoleAppSigma/obj/Debug/net8.0/ConsoleAppSigma.pdb
+/home/rene/Desktop/Folders/CodingProjects/TestAppStuff/ConsoleAppSigma/obj/Debug/net8.0/ConsoleAppSigma.genruntimeconfig.cache
+/home/rene/Desktop/Folders/CodingProjects/TestAppStuff/ConsoleAppSigma/obj/Debug/net8.0/ref/ConsoleAppSigma.dll
