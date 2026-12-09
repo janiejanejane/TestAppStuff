@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/rene/Desktop/Folders/CodingProjects/TestAppStuff/ConsoleAppSigma/ConsoleAppSigma.csproj",
-      "projectName": "ConsoleAppSigma",
-      "projectPath": "/home/rene/Desktop/Folders/CodingProjects/TestAppStuff/ConsoleAppSigma/ConsoleAppSigma.csproj",
+      "projectUniqueName": "/home/rene/Desktop/Folders/CodingProjects/TestAppStuff/Polytoria/Polytoria.csproj",
+      "projectName": "Polytoria",
+      "projectPath": "/home/rene/Desktop/Folders/CodingProjects/TestAppStuff/Polytoria/Polytoria.csproj",
       "packagesPath": "/home/rene/.nuget/packages/",
-      "outputPath": "/home/rene/Desktop/Folders/CodingProjects/TestAppStuff/ConsoleAppSigma/obj/",
+      "outputPath": "/home/rene/Desktop/Folders/CodingProjects/TestAppStuff/Polytoria/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/home/rene/.nuget/NuGet/NuGet.Config"

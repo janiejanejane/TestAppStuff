@@ -49,9 +49,12 @@ public class Vector2 // Some text taken from https://v2docs.polytoria.com/api/ty
 
 
     // Methods
+   /* public static float Distance(Vector2 from, Vector2 to)
+    {
+        return MathF.Sqrt()
+    }
 
-
-
+    */
     // Functions
 
 

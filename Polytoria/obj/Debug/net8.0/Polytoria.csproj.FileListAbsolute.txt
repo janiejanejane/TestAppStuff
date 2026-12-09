@@ -1,0 +1,15 @@
+/home/rene/Desktop/Folders/CodingProjects/TestAppStuff/Polytoria/bin/Debug/net8.0/Polytoria
+/home/rene/Desktop/Folders/CodingProjects/TestAppStuff/Polytoria/bin/Debug/net8.0/Polytoria.deps.json
+/home/rene/Desktop/Folders/CodingProjects/TestAppStuff/Polytoria/bin/Debug/net8.0/Polytoria.runtimeconfig.json
+/home/rene/Desktop/Folders/CodingProjects/TestAppStuff/Polytoria/bin/Debug/net8.0/Polytoria.dll
+/home/rene/Desktop/Folders/CodingProjects/TestAppStuff/Polytoria/bin/Debug/net8.0/Polytoria.pdb
+/home/rene/Desktop/Folders/CodingProjects/TestAppStuff/Polytoria/obj/Debug/net8.0/Polytoria.GeneratedMSBuildEditorConfig.editorconfig
+/home/rene/Desktop/Folders/CodingProjects/TestAppStuff/Polytoria/obj/Debug/net8.0/Polytoria.AssemblyInfoInputs.cache
+/home/rene/Desktop/Folders/CodingProjects/TestAppStuff/Polytoria/obj/Debug/net8.0/Polytoria.AssemblyInfo.cs
+/home/rene/Desktop/Folders/CodingProjects/TestAppStuff/Polytoria/obj/Debug/net8.0/Polytoria.csproj.CoreCompileInputs.cache
+/home/rene/Desktop/Folders/CodingProjects/TestAppStuff/Polytoria/obj/Debug/net8.0/Polytoria.sourcelink.json
+/home/rene/Desktop/Folders/CodingProjects/TestAppStuff/Polytoria/obj/Debug/net8.0/Polytoria.dll
+/home/rene/Desktop/Folders/CodingProjects/TestAppStuff/Polytoria/obj/Debug/net8.0/refint/Polytoria.dll
+/home/rene/Desktop/Folders/CodingProjects/TestAppStuff/Polytoria/obj/Debug/net8.0/Polytoria.pdb
+/home/rene/Desktop/Folders/CodingProjects/TestAppStuff/Polytoria/obj/Debug/net8.0/Polytoria.genruntimeconfig.cache
+/home/rene/Desktop/Folders/CodingProjects/TestAppStuff/Polytoria/obj/Debug/net8.0/ref/Polytoria.dll
