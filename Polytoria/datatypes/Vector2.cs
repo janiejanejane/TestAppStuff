@@ -1,6 +1,6 @@
 using System;
 
-namespace ConsoleAppSigma;
+namespace Polytoria;
 
 public readonly record struct Vector2(float x, float y)
  // Some text taken from https://v2docs.polytoria.com/api/types/types/Vector2/ for comments
@@ -20,10 +20,7 @@ public readonly record struct Vector2(float x, float y)
     public static Vector2 New() => new() {x = 0, y = 0};
     public static Vector2 New(float data) => new() {x = data, y = data};
     public static Vector2 New(float X, float Y) => new() {x = X, y = Y};
-    public static Vector2 New(bool d) => new() {x = d ? 1 : 0, y = d ? 1 : 0}; 
-    public static Vector2 New(bool X, bool Y) => new() {x = X ? 1 : 0, y = Y ? 1 : 0};
-    public static Vector2 New(float d, bool X, bool Y) => new() {x = X ? d : 0, y = Y ? d : 0};
-    public static Vector2 New(float X, float Y, bool XBool, bool YBool) => new() {x = XBool ? X : 0, y = YBool ? Y : 0};
+    public static Vector2 New(Vector3 vec3) => new(vec3.x, vec3.y);
 
     // Metamethods
     public static Vector2 operator +(Vector2 a, float d) => new(a.x + d, a.y + d);
@@ -43,14 +40,7 @@ public readonly record struct Vector2(float x, float y)
     // Functions
     public static float Distance(Vector2 a, Vector2 b) => MathF.Sqrt(MathF.Pow(a.x - b.x, 2) + MathF.Pow(a.y - b.y, 2));
 
-
-
-
-
-    static void Main(string[] args)
-    {
-        Vector2 A = Vector2.New(true);
-        Console.WriteLine(A.x);
-    }
-
+   
 }
+
+

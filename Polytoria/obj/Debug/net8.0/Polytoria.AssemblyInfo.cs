@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Polytoria")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2b8c6b61a5969bc933147a35081a2dbf5efc4e5a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0fd6b964f9bf31c2c384a89f19725fc4319ceb48")]
 [assembly: System.Reflection.AssemblyProductAttribute("Polytoria")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Polytoria")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
