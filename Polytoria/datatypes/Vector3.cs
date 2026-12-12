@@ -27,7 +27,16 @@ public readonly record struct Vector3(float x, float y, float z)
     public static Vector3 New(Vector2 vec2) => new(vec2.x, vec2.y, 0);
     
     // Metamethods
-
+    public static Vector3 operator +(Vector3 a, float d) => new(a.x + d, a.y + d, a.z + d);
+    public static Vector3 operator +(Vector3 a, Vector3 b) => new(a.x + b.x, a.y + b.y, a.z + b.z);
+    public static Vector3 operator -(Vector3 a) => new(-a.x, -a.y, -a.z);
+    public static Vector3 operator -(Vector3 a, Vector3 b) => new(a.x - b.x, a.y - b.y, a.z - b.z);
+    public static Vector3 operator *(Vector3 a, float d) => new(a.x * d, a.y * d, a.z * d);
+    public static Vector3 operator *(float d, Vector3 a) => new(a.x * d, a.y * d, a.z * d);
+    public static Vector3 operator *(Vector3 a, Vector3 b) => new(a.x * b.x, a.y * b.y, a.z * b.z);
+    public static Vector3 operator /(Vector3 a, float d) => new(a.x / d, a.y / d, a.z / d);
+    public static Vector3 operator /(Vector3 a, Vector3 b) => new(a.x / b.x, a.y / b.y, a.z / b.z);
+    public override string ToString() => $"<Vector3: {x}, {y}, {z}>";
 
     // Methods
     public Vector3 Normalized => Magnitude == 0 ? Vector3.Zero : Vector3.New(x / Magnitude, y / Magnitude, z / Magnitude);

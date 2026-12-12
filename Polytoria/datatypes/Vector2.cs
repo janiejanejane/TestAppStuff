@@ -7,6 +7,7 @@ public readonly record struct Vector2(float x, float y)
 {
     float Magnitude => MathF.Sqrt(x * x + y * y);
     float SqrMagnitude => x * x + y * y;
+    public Vector2 Normalized => Magnitude == 0 ? Vector2.Zero : Vector2.New(x / Magnitude, y / Magnitude);
 
     // Shorthands
     public static readonly Vector2 Down = New(0, -1); // Shorthand for Vector2.New(0, -1)
@@ -24,17 +25,18 @@ public readonly record struct Vector2(float x, float y)
 
     // Metamethods
     public static Vector2 operator +(Vector2 a, float d) => new(a.x + d, a.y + d);
-    public static Vector2 operator +(Vector2 a, Vector2 b) => new(a.x + b.x, a.y + b.x);
+    public static Vector2 operator +(Vector2 a, Vector2 b) => new(a.x + b.x, a.y + b.y);
     public static Vector2 operator -(Vector2 a) => new(-a.x, -a.y);
     public static Vector2 operator -(Vector2 a, Vector2 b) => new(a.x - b.x, a.y - b.y);
     public static Vector2 operator *(Vector2 a, float d) => new(a.x * d, a.y * d);
     public static Vector2 operator *(float d, Vector2 a) => new(a.x * d, a.y * d);
-    public static Vector2 operator *(Vector2 a, Vector2 b) => new(a.x * b.x, a.y * b.x);  
+    public static Vector2 operator *(Vector2 a, Vector2 b) => new(a.x * b.x, a.y * b.y);  
     public static Vector2 operator /(Vector2 a, float d) => new(a.x / d, a.y / d); 
     public static Vector2 operator /(Vector2 a, Vector2 b) => new(a.x / b.x, a.y / b.y); 
+    public override string ToString() => $"<Vector2: {x}, {y}>";
 
     // Methods
-    public Vector2 Normalized => Magnitude == 0 ? Vector2.Zero : Vector2.New(x / Magnitude, y / Magnitude);
+    
 
 
     // Functions

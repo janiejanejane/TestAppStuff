@@ -8,6 +8,7 @@ class project
     {
         Vector2 v = Vector2.New(5, 8);
         Vector3 t = Vector3.New(v + 3);
-        Console.WriteLine(t.y);
+        Console.WriteLine(v);
+        Console.WriteLine(t);
     }
 }
