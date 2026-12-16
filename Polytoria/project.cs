@@ -9,8 +9,20 @@ public class Project
 {
     static void Main(string[] args)
     {
-        Bee Jerry = Bee.New();
-        Jerry.AddTag("Worker");
-        Console.WriteLine(Jerry.HasTag("Worker"));
+        Bee Maikha = Bee.New("Maikha");
+        Maikha.AddTag("Worker");
+        
+        Maikha.Work();
+        Maikha.Work();
+        Maikha.Work();
+        Maikha.Work();
+        Maikha.Work();
+        Maikha.Sleep();
+        Maikha.Sleep();
+        Maikha.Sleep();
+        Maikha.Sleep();
+        Maikha.Sleep();
+
+        Console.WriteLine(Maikha);
     }
 }

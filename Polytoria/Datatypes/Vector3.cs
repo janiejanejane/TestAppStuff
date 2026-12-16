@@ -11,8 +11,8 @@ public class Vector3(float x, float y, float z)
     public float y { get; set; } = y;
     public float z { get; set; } = z;
 
-    float Magnitude => MathF.Sqrt(x * x + y * y + z * z);
-    float SqrMagnitude => x * x + y * y + z * z;
+    public float Magnitude => MathF.Sqrt(x * x + y * y + z * z);
+    public float SqrMagnitude => x * x + y * y + z * z;
 
     // Shorthands
     public static readonly Vector3 Forward = New(0, 0, -1); // Shorthand for Vector3.New(0, 0, -1)
