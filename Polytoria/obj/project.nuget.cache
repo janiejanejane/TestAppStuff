@@ -1,12 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "zuQWOll245Y=",
+  "dgSpecHash": "CVDC5uB1JII=",
   "success": true,
   "projectFilePath": "/home/rene/Desktop/Folders/CodingProjects/TestAppStuff/Polytoria/Polytoria.csproj",
-  "expectedPackageFiles": [
-    "/home/rene/.nuget/packages/microsoft.netcore.app.ref/8.0.34/microsoft.netcore.app.ref.8.0.34.nupkg.sha512",
-    "/home/rene/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.34/microsoft.aspnetcore.app.ref.8.0.34.nupkg.sha512",
-    "/home/rene/.nuget/packages/microsoft.netcore.app.host.linux-x64/8.0.34/microsoft.netcore.app.host.linux-x64.8.0.34.nupkg.sha512"
-  ],
+  "expectedPackageFiles": [],
   "logs": []
 }

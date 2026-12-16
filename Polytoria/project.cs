@@ -1,14 +1,16 @@
 using System;
 
-namespace  Polytoria;
 
-class project
+namespace Polytoria;
+using Polytoria.Datamodel;
+
+
+public class Project
 {
     static void Main(string[] args)
     {
-        Vector2 v = Vector2.New(5, 8);
-        Vector3 t = Vector3.New(v + 3);
-        Console.WriteLine(v);
-        Console.WriteLine(t);
+        Bee Jerry = Bee.New();
+        Jerry.AddTag("Worker");
+        Console.WriteLine(Jerry.HasTag("Worker"));
     }
 }

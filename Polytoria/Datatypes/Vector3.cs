@@ -1,11 +1,16 @@
 using System;
 
 
-namespace Polytoria;
+namespace Polytoria.Datatypes;
 
-public readonly record struct Vector3(float x, float y, float z)
+public class Vector3(float x, float y, float z)
  // Some text taken from https://v2docs.polytoria.com/api/types/types/Vector3/ for comments
 {
+
+    public float x { get; set; } = x;
+    public float y { get; set; } = y;
+    public float z { get; set; } = z;
+
     float Magnitude => MathF.Sqrt(x * x + y * y + z * z);
     float SqrMagnitude => x * x + y * y + z * z;
 
